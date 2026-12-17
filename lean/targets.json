@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-011325-AAE5-IntegerTwoColoringsAdmitSubpowerProgressionBounds",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "e10f7c80357566af3c764e40ccee550fc112ac0bb9564a95dce69e4e87bbde6e",
+      "source": {
+        "revision": "103ab6ec68d08c3274965b8a2226c484902a03ba",
+        "path": "README.md",
+        "sha256": "9566451daf9f9d7d82623058f1c3e6f9461e3d6d92a41a1c00fcb1277aa757d2",
+        "authors": [
+          "Petruska",
+          "Endre Szemerédi"
+        ],
+        "locator": "Printed page 93, PDF page 5, opening paragraph, sentence beginning “They expect a negative answer”. Erdős attributes the expectation to Petruska and Szemerédi.",
+        "prior_credit": "F. Cohen posed the extremal question. Petruska and Szemerédi made the subpower prediction reported by Paul Erdős. József Beck’s later logarithmic upper bound implies the subpower prediction."
+      },
+      "reading": {
+        "en": {
+          "statement": "Cohen asks what monochromatic progression length every two-coloring of the integers guarantees for infinitely many positive common differences. Consider the subpower upper bound recorded by Erdős.\n\nFor every real $\\varepsilon>0$, there exists a coloring $c:\\mathbb Z\\to\\{0,1\\}$ for which only finitely many positive integers $d$ admit a monochromatic arithmetic progression of common difference $d$ and length $k>d^\\varepsilon$. For a chosen exponent, the same coloring applies to every common difference.",
+          "title": "Subpower bound for monochromatic progression lengths in integer two-colorings (Erdős Problem 187)",
+          "value": "The formal statement specifies that a coloring is chosen for each positive exponent and that it need only have finitely many exceptional common differences. This isolates the upper bound that Beck’s logarithmic estimate settles."
+        },
+        "zh": {
+          "statement": "Cohen 问，在整数的任意二染色中，对无穷多个正公差能保证出现多长的单色等差数列。考虑 Erdős 记载的次幂上界预期。\n\n对每个实数 $\\varepsilon>0$，都存在一种染色 $c:\\mathbb Z\\to\\{0,1\\}$，使得仅有有限多个正整数 $d$ 能作为长度 $k>d^\\varepsilon$ 的单色等差数列的公差。给定指数后，所有公差共用同一种染色。",
+          "title": "整数二染色中单色等差数列长度的次幂上界（Erdős 问题第 187 题）",
+          "value": "形式化命题明确了染色的选择顺序。每个正指数对应一种染色，该染色只容许有限多个例外公差。Beck 的对数上界由此可以直接回答这项预期。"
+        }
+      }
+    }
+  }
 }
